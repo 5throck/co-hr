@@ -102,10 +102,6 @@ Ten variant-specific domain skills are registered for co-hr in `skill_manifest.v
 - **Legal disclaimer**: co-hr deliverables are not legal advice. Matters requiring a legal determination must be reviewed by the jurisdiction's licensed labor professional or lawyer (per the active country profile).
 <!-- END VARIANT-INJECT -->
 
-## Computational Integrity
-
-All numeric outputs in deliverables (aggregations, statistics, percentages, metrics) must be computed by executed code (bun/TypeScript scripts) — never by the AI performing arithmetic directly. High-precision or safety-critical domains (Class A: aerospace, precision control, regulated finance) require validated external tools. See `docs/context.md` § Computational Integrity Standards for the full policy; label AI estimates **approximate**.
-
 ## File Organization Policy
 
 <!-- VARIANT-INJECT: file-organization -->
@@ -177,7 +173,6 @@ disclaimer and be flagged for review by the jurisdiction's licensed labor profes
 This section replaces the workspace PM's governance workflow with variant-specific logic.
 <!-- END VARIANT-SECTION -->
 
-
 ### Agent Roster
 
 <!-- VARIANT-SECTION: agent-roster -->
@@ -188,7 +183,6 @@ i18n-specialist, and 11 HR-domain specialists spanning labor compliance/relation
 HRM, HRD, org design, change management, and HR data analytics).
 This section replaces the workspace PM's agent roster with variant-specific agents.
 <!-- END VARIANT-SECTION -->
-
 
 ### Dispatch Protocol
 
