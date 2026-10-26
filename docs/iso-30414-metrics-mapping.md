@@ -174,4 +174,4 @@ This document is a **reference layer** consumed by the `hr-metrics-analysis` ski
 
 ---
 
-*Last Updated: 2026-10-26 — ISO 30414 Metrics Mapping v1.0.0*
+*Last Updated: 2026-10-27 — ISO 30414 Metrics Mapping v1.0.0*
