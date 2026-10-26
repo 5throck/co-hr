@@ -2,4 +2,4 @@ variant=co-hr
 version=0.20.1
 platform=all
 country=KR
-upgraded=2026-10-26T11:54:11.718Z
+upgraded=2026-10-26T17:32:02.484Z
