@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-10-26T17:32:09.871Z
+**Generated**: 2026-10-26T21:07:14.865Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,20 +19,20 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| career-succession-consultant | agents/career-succession-consultant.md | medium | inherit | 2026-10-07 |
-| change-management-partner | agents/change-management-partner.md | medium | inherit | 2026-10-07 |
-| compensation-benefits-analyst | agents/compensation-benefits-analyst.md | medium | inherit | 2026-10-07 |
-| data-analyst | agents/data-analyst.md | medium | inherit | 2026-10-07 |
+| career-succession-consultant | agents/career-succession-consultant.md | medium | inherit | 2026-10-26 |
+| change-management-partner | agents/change-management-partner.md | medium | inherit | 2026-10-26 |
+| compensation-benefits-analyst | agents/compensation-benefits-analyst.md | medium | inherit | 2026-10-26 |
+| data-analyst | agents/data-analyst.md | medium | inherit | 2026-10-26 |
 | i18n-specialist | agents/i18n-specialist.md | medium | inherit | 2026-10-07 |
-| labor-compliance-analyst | agents/labor-compliance-analyst.md | medium | inherit | 2026-10-07 |
-| labor-relations-specialist | agents/labor-relations-specialist.md | medium | inherit | 2026-10-07 |
-| learning-development-specialist | agents/learning-development-specialist.md | medium | inherit | 2026-10-07 |
-| org-design-consultant | agents/org-design-consultant.md | medium | inherit | 2026-10-07 |
-| performance-management-consultant | agents/performance-management-consultant.md | medium | inherit | 2026-10-07 |
+| labor-compliance-analyst | agents/labor-compliance-analyst.md | medium | inherit | 2026-10-26 |
+| labor-relations-specialist | agents/labor-relations-specialist.md | medium | inherit | 2026-10-26 |
+| learning-development-specialist | agents/learning-development-specialist.md | medium | inherit | 2026-10-26 |
+| org-design-consultant | agents/org-design-consultant.md | medium | inherit | 2026-10-26 |
+| performance-management-consultant | agents/performance-management-consultant.md | medium | inherit | 2026-10-26 |
 | pm | agents/pm.md | medium | inherit | 2026-10-07 |
 | README_ko | agents/README_ko.md | N/A | N/A | 2026-10-10 |
-| safety-health-officer | agents/safety-health-officer.md | medium | inherit | 2026-10-07 |
-| talent-acquisition-specialist | agents/talent-acquisition-specialist.md | medium | inherit | 2026-10-07 |
+| safety-health-officer | agents/safety-health-officer.md | medium | inherit | 2026-10-26 |
+| talent-acquisition-specialist | agents/talent-acquisition-specialist.md | medium | inherit | 2026-10-26 |
 
 ---
 
