@@ -9,8 +9,8 @@
       "name": "career-succession-consultant",
       "scope": "root",
       "capability": "career-succession-consultant",
-      "content_hash": "bf89e479e764dabd",
-      "version": "1.1.0",
+      "content_hash": "101f19af103d7c8b",
+      "version": "1.1.1",
       "mirrors": [
         "agents/career-succession-consultant.md"
       ]
@@ -22,8 +22,8 @@
       "name": "change-management-partner",
       "scope": "root",
       "capability": "change-management-partner",
-      "content_hash": "afd36e99299c4335",
-      "version": "1.1.0",
+      "content_hash": "1ba9046ceb1e6915",
+      "version": "1.1.1",
       "mirrors": [
         "agents/change-management-partner.md"
       ]
@@ -35,8 +35,8 @@
       "name": "compensation-benefits-analyst",
       "scope": "root",
       "capability": "compensation-benefits-analyst",
-      "content_hash": "a5720cf6e6f2b4d0",
-      "version": "1.1.0",
+      "content_hash": "0243b79e184a1b8e",
+      "version": "1.1.1",
       "mirrors": [
         "agents/compensation-benefits-analyst.md"
       ]
@@ -48,8 +48,8 @@
       "name": "data-analyst",
       "scope": "root",
       "capability": "data-analyst",
-      "content_hash": "c3faaa3f0a3f763e",
-      "version": "1.1.0",
+      "content_hash": "cd4c219c686b4eb3",
+      "version": "1.1.1",
       "mirrors": [
         "agents/data-analyst.md"
       ]
@@ -61,7 +61,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "612df92d7f8ecab1",
+      "content_hash": "17347bf82d7dbd07",
       "version": "1.1.0",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -74,8 +74,8 @@
       "name": "labor-compliance-analyst",
       "scope": "root",
       "capability": "labor-compliance-analyst",
-      "content_hash": "12e9ab67c0f59a91",
-      "version": "1.1.0",
+      "content_hash": "9c62d9b30caf7f51",
+      "version": "1.1.1",
       "mirrors": [
         "agents/labor-compliance-analyst.md"
       ]
@@ -87,8 +87,8 @@
       "name": "labor-relations-specialist",
       "scope": "root",
       "capability": "labor-relations-specialist",
-      "content_hash": "3ed711f2878b09aa",
-      "version": "1.1.0",
+      "content_hash": "466d9ed3911a8447",
+      "version": "1.1.1",
       "mirrors": [
         "agents/labor-relations-specialist.md"
       ]
@@ -100,8 +100,8 @@
       "name": "learning-development-specialist",
       "scope": "root",
       "capability": "learning-development-specialist",
-      "content_hash": "9c23704e309747bf",
-      "version": "1.1.0",
+      "content_hash": "9d2c4b2f38140e13",
+      "version": "1.1.1",
       "mirrors": [
         "agents/learning-development-specialist.md"
       ]
@@ -113,8 +113,8 @@
       "name": "org-design-consultant",
       "scope": "root",
       "capability": "org-design-consultant",
-      "content_hash": "9e19462aea53665c",
-      "version": "1.1.0",
+      "content_hash": "fef7c7c002df36de",
+      "version": "1.1.1",
       "mirrors": [
         "agents/org-design-consultant.md"
       ]
@@ -126,8 +126,8 @@
       "name": "performance-management-consultant",
       "scope": "root",
       "capability": "performance-management-consultant",
-      "content_hash": "38023b045045059b",
-      "version": "1.1.0",
+      "content_hash": "fbeafde6d66bbf61",
+      "version": "1.1.1",
       "mirrors": [
         "agents/performance-management-consultant.md"
       ]
@@ -139,7 +139,7 @@
       "name": "pm",
       "scope": "root",
       "capability": "pm",
-      "content_hash": "37bc0ec4977767f3",
+      "content_hash": "e61b561d377befe0",
       "version": "0.1.0",
       "mirrors": [
         "agents/pm.md"
@@ -152,8 +152,8 @@
       "name": "safety-health-officer",
       "scope": "root",
       "capability": "safety-health-officer",
-      "content_hash": "e112eba368d65190",
-      "version": "1.1.0",
+      "content_hash": "d739a9d74c79b63b",
+      "version": "1.1.1",
       "mirrors": [
         "agents/safety-health-officer.md"
       ]
@@ -165,8 +165,8 @@
       "name": "talent-acquisition-specialist",
       "scope": "root",
       "capability": "talent-acquisition-specialist",
-      "content_hash": "bdeb28e2f8b3729d",
-      "version": "1.1.0",
+      "content_hash": "fa199b2a2b1e3d00",
+      "version": "1.1.1",
       "mirrors": [
         "agents/talent-acquisition-specialist.md"
       ]
