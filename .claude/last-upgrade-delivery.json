@@ -1,20 +1,24 @@
 {
   "schemaVersion": 2,
-  "timestamp": "2026-10-31T15:56:49.943Z",
+  "timestamp": "2026-11-01T06:07:14.431Z",
   "project": "co-hr",
   "templateVersion": "0.26.0",
-  "templateSha": "2df8a6aa356d6ce3f0788850faf23604d7dbb65c",
+  "templateSha": "e7ee2fdbec49b615bef1117d987572e4d89c3c43",
   "baseSha": "0934ad26a320270f5a87a7353ed921dd6b39a9ac",
   "files": [
+    ".agents/mcp.json",
     ".claude/settings.json",
+    ".gemini/settings.json",
     ".githooks/pre-rebase",
     ".gitignore",
+    ".mcp.json",
     "AGENTS.md",
     "CLAUDE.md",
     "CODEX.md",
     "docs/governance/agents/execution-plan-templates.md",
     "docs/iso-30414-metrics-mapping.md",
     "docs/workspace-schema.json",
+    "opencode.json",
     "scripts/SCRIPTS.md",
     "scripts/lib/model-literal-patterns.ts",
     "scripts/lib/self-managed-tools.ts",
@@ -28,8 +32,16 @@
     "scripts/lib/hook-dedupe.ts"
   ],
   "baselines": {
+    ".agents/mcp.json": {
+      "hash": "c1391d865620cde604fcdab1b87b329853ffeb16d5a385f10a1b9d3b443a9492",
+      "templateVersion": "0.26.0"
+    },
     ".claude/settings.json": {
       "hash": "bb4c6319c25e19aa5a66824031725c51c125f85312b41fff7533556745af6aef",
+      "templateVersion": "0.26.0"
+    },
+    ".gemini/settings.json": {
+      "hash": "ad2f2229a8e2baabe816a35f00b78d8a2c048442eadb1f5b00506caa3d1f9e75",
       "templateVersion": "0.26.0"
     },
     ".githooks/commit-msg": {
@@ -54,6 +66,10 @@
     },
     ".gitignore": {
       "hash": "a30fa52a3f17372aab4142032aa5586b82d397659fcd812dd6222977a74b4e35",
+      "templateVersion": "0.26.0"
+    },
+    ".mcp.json": {
+      "hash": "c1391d865620cde604fcdab1b87b329853ffeb16d5a385f10a1b9d3b443a9492",
       "templateVersion": "0.26.0"
     },
     "AGENTS.md": {
@@ -101,7 +117,11 @@
       "templateVersion": "0.26.0"
     },
     "docs/workspace-schema.json": {
-      "hash": "0be8005b71f4a00ee2f198a8b0c80870ad8ca04dec79a438806d1f791d0ed25d",
+      "hash": "68c66d85bced635bbffe099b7169e47deb46468db6c9bf64add683e5d0fbc520",
+      "templateVersion": "0.26.0"
+    },
+    "opencode.json": {
+      "hash": "1faea3c5c06f4d1243391a92fde32669b40418b3064fbdac9acbe4219a56396b",
       "templateVersion": "0.26.0"
     },
     "scripts/lib/hook-dedupe.ts": {
@@ -121,7 +141,7 @@
       "templateVersion": "0.26.0"
     },
     "scripts/lib/upgrade-policy.ts": {
-      "hash": "010b43c7b4c1d0b6aeb8536bc32697c32e72397f1ad28a7856f17fa13d0f5fe0",
+      "hash": "6a06bcc8ac090fdac68a3a32c0ffe66e82fe878e2b297dbc463eeb4ac8fe8ada",
       "templateVersion": "0.26.0"
     },
     "scripts/lifecycle-sync-audit.ts": {
@@ -137,7 +157,7 @@
       "templateVersion": "0.26.0"
     },
     "scripts/validate-templates.ts": {
-      "hash": "38631cd1115e81c1712bad2eacfe0874d0a69e0c6607cb2fb0cef924f7748111",
+      "hash": "16117ac3d2cec02f93dc5e00720a78ab9bb952c3a24b0c3e1daf5c3fbb8b70a0",
       "templateVersion": "0.26.0"
     },
     "scripts/agent-lifecycle-audit.ts": {
@@ -650,6 +670,14 @@
       "path": "CLAUDE.md",
       "policy": "MERGE_MANAGED",
       "pass": "MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): COMMON-CLAUDE — project block diverged from the template and was restamped (9 line(s) → 9 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "CLAUDE.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
       "severity": "INFO"
@@ -883,7 +911,7 @@
       "policy": "MERGE_MANAGED",
       "pass": "MERGE",
       "verdict": "REGION_IN_SYNC",
-      "detail": "89 of 99 out-of-zone lines byte-equal — in-sync regions carry no write channel; 9 divergent block(s) below",
+      "detail": "73 of 99 out-of-zone lines byte-equal — in-sync regions carry no write channel; 33 divergent block(s) below",
       "severity": "INFO"
     },
     {
@@ -962,6 +990,206 @@
       "path": "CODEX.md",
       "policy": "MERGE_MANAGED",
       "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '### 4. MCP Configurations' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '### 4. MCP Configurations' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (3 line(s)) after '### 4. MCP Configurations' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (3 line(s)) absent from the project copy after '### 4. MCP Configurations' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (3 line(s)) after '### 4. MCP Configurations' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (3 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "EVOLVED_REGION",
+      "detail": "project-authored line-block (1 line(s)) after '## Graft — repo context graph' — preserved (WARN — port candidate: land it template-side inside a managed zone or skeleton-registry section per the adjudicated-port procedure (sync-overwrite-policy §6))",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_AHEAD_REGION",
+      "detail": "template line-block (1 line(s)) absent from the project copy after '## Graft — repo context graph' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
+      "severity": "WARN"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): COMMON-CODEX — project block diverged from the template and was restamped (90 line(s) → 90 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "CODEX.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
       "severity": "INFO"
@@ -972,6 +1200,14 @@
       "pass": "MERGE",
       "verdict": "MERGE",
       "detail": "managed-zone merge delivered (non-destructive union/insert)",
+      "severity": "INFO"
+    },
+    {
+      "path": ".gitignore",
+      "policy": "MERGE_MANAGED",
+      "pass": "MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): WORKSPACE-MANAGED:Git ignore patterns. Content outside this block is preserved during project upgrades. — project block diverged from the template and was restamped (88 line(s) → 94 line(s))",
       "severity": "INFO"
     },
     {
@@ -1013,6 +1249,22 @@
       "verdict": "TEMPLATE_AHEAD_REGION",
       "detail": "template line-block (1 line(s)) absent from the project copy after '### §3.6 3-Tier Strategy' — template content the project never received, or a deliberate project deletion (WARN — never silently reverted; ERROR only when a write channel targets the span)",
       "severity": "WARN"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): WORKSPACE-MANAGED:tier-model-mapping — project block diverged from the template and was restamped (5 line(s) → 5 line(s))",
+      "severity": "INFO"
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "MERGE_MANAGED",
+      "pass": "DOCS_MERGE",
+      "verdict": "TEMPLATE_DELTA",
+      "detail": "template-authoritative managed block restamped (template wins): WORKSPACE-MANAGED:tier-model-mapping — project block diverged from the template and was restamped (3 line(s) → 3 line(s))",
+      "severity": "INFO"
     },
     {
       "path": "AGENTS.md",
@@ -1095,7 +1347,7 @@
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.31.0 → 1.33.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.31.0 → 1.34.0 — version-gated delivery over the delivered baseline",
       "baseline": {
         "hash": "fba94fb10fbc6414e03364325233088a7d99e4b8932e0eccccb1f74a3381cb5d",
         "templateVersion": "0.25.0"
@@ -1135,7 +1387,7 @@
       "policy": "SYNC",
       "pass": "SYNC_IF_NEWER: scripts/",
       "verdict": "ADOPT",
-      "detail": "1.66.0 → 1.67.0 — version-gated delivery over the delivered baseline",
+      "detail": "1.66.0 → 1.68.0 — version-gated delivery over the delivered baseline",
       "baseline": {
         "hash": "9accf8c2901a678e6f22569a08490d4cf7ff1f2a133e24eabbef4fd3b17f6f36",
         "templateVersion": "0.25.0"
@@ -1351,6 +1603,14 @@
       "severity": "INFO"
     },
     {
+      "path": ".gemini/settings.json",
+      "policy": "JSON_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "MERGE",
+      "detail": "settings deep-merged (template keys arrived, no project-only entries to preserve)",
+      "severity": "INFO"
+    },
+    {
       "path": ".claude/settings.json",
       "policy": "JSON_MERGE",
       "pass": "TEMPLATE TREE SYNC",
@@ -1487,6 +1747,22 @@
       "severity": "INFO"
     },
     {
+      "path": ".mcp.json",
+      "policy": "JSON_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "MERGE",
+      "detail": "settings deep-merged — project-only entries preserved: mcpServers.graft",
+      "severity": "INFO"
+    },
+    {
+      "path": ".agents/mcp.json",
+      "policy": "JSON_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "MERGE",
+      "detail": "settings deep-merged — project-only entries preserved: mcpServers.graft",
+      "severity": "INFO"
+    },
+    {
       "path": "docs/specs/registry.json",
       "policy": "WORKSPACE",
       "pass": "TEMPLATE TREE SYNC",
@@ -1499,7 +1775,7 @@
       "policy": "SCHEMA_MERGE",
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "MERGE",
-      "detail": "schema merge — landed: —; preserved: —; template changes withheld (project-wins): 4",
+      "detail": "schema merge — landed: —; preserved: —; landed template deltas: 3; template changes withheld (project-wins): 1",
       "severity": "INFO"
     },
     {
@@ -1507,24 +1783,24 @@
       "policy": "SCHEMA_MERGE",
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "TEMPLATE_DELTA",
-      "detail": "template change withheld (project-wins): models.codex.high — project \"gpt-5.6-sol\" vs template \"gpt-6.1-sol\"",
-      "severity": "WARN"
+      "detail": "template-authoritative vocabulary landed (template wins): models.codex.high — project \"gpt-5.6-sol\" vs template \"gpt-6.1-sol\"",
+      "severity": "INFO"
     },
     {
       "path": "docs/workspace-schema.json",
       "policy": "SCHEMA_MERGE",
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "TEMPLATE_DELTA",
-      "detail": "template change withheld (project-wins): models.codex.medium — project \"gpt-5.6-terra\" vs template \"gpt-6.1-terra\"",
-      "severity": "WARN"
+      "detail": "template-authoritative vocabulary landed (template wins): models.codex.medium — project \"gpt-5.6-terra\" vs template \"gpt-6.1-terra\"",
+      "severity": "INFO"
     },
     {
       "path": "docs/workspace-schema.json",
       "policy": "SCHEMA_MERGE",
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "TEMPLATE_DELTA",
-      "detail": "template change withheld (project-wins): models.codex.low — project \"gpt-5.6-luna\" vs template \"gpt-6-luna\"",
-      "severity": "WARN"
+      "detail": "template-authoritative vocabulary landed (template wins): models.codex.low — project \"gpt-5.6-luna\" vs template \"gpt-6-luna\"",
+      "severity": "INFO"
     },
     {
       "path": "docs/workspace-schema.json",
@@ -1616,6 +1892,14 @@
       "pass": "TEMPLATE TREE SYNC",
       "verdict": "SEED_SKIP",
       "detail": "project copy exists — add-if-missing seed withheld (project-owned config)",
+      "severity": "INFO"
+    },
+    {
+      "path": "opencode.json",
+      "policy": "JSON_MERGE",
+      "pass": "TEMPLATE TREE SYNC",
+      "verdict": "MERGE",
+      "detail": "settings deep-merged — project-only entries preserved: mcp.graft",
       "severity": "INFO"
     },
     {
