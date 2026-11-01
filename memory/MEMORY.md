@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-02](2026-11-02.md) | chore(templates): upgrade template delivery 0.26.0 -> 0.27.0 |
 | [2026-11-01](2026-11-01.md) | chore(templates): upgrade template delivery 0.25.0 -> 0.26.0 |
 | [2026-11-01](2026-11-01.md) | chore(templates): converge tier vocabulary to 0.26.0 registry values (T-followup) |
 | [2026-10-31](2026-10-31.md) | chore(templates): upgrade template delivery 0.23.0 -> 0.25.0 |
@@ -11,7 +12,7 @@
 | [2026-10-28](2026-10-28.md) | chore: workspace sync (0 files) |
 | [2026-10-27](2026-10-27.md) | chore: upgrade template delivery (0.20.1 tree sync + ADR-0102 agent tier delivery) |
 | [2026-10-26](2026-10-26.md) | chore(scripts): workspace sync (26 files) |
-| [2026-10-25](2026-10-25.md) | docs(docs): workspace sync (16 files) |
+| 2026-10-25 | docs(docs): workspace sync (16 files) |
 | 2026-10-22 | feat(governance): bind PM role bootstrap in AGENTS.md |
 | 2026-10-19 | chore(scripts): workspace sync (17 files) |
 | 2026-10-17 | docs(docs): workspace sync (13 files) |
