@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-01T18:29:13.295Z
+**Generated**: 2026-11-02T22:51:29.244Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -9,7 +9,7 @@
 ## Summary
 
 - **Agents**: 14
-- **Skills**: 56
+- **Skills**: 57
 - **Scripts**: 98 *(top-level CLI scripts; library/helper modules under `scripts/lib/`, `scripts/helpers/`, `scripts/hooks/`, and `scripts/validators/` plus experiment files under `scripts/experiments/` are excluded here — `scripts/SCRIPTS.md` is the full registry)*
 - **Commands**: 7
 
@@ -50,6 +50,7 @@
 | competency-modeling | 1.0.0 | active | skills/competency-modeling/SKILL.md | workspace | competency model, competency framework, competency dictionary, proficiency leveling, behavioral anchors, competency assessment design | learning-development-specialist |
 | consulting-report-writing | 1.0.1 | active | skills/consulting-report-writing/SKILL.md | workspace | consulting report, strategy report, recommendation memo, report writing, issue tree, consulting deliverable | pm |
 | decision-record | 1.1.0 | active | skills/decision-record/SKILL.md | workspace | decision record, gate ruling, go/no-go decision, escalation decision, record a decision | pm |
+| delegate-to-hub | 1.0.1 | active | skills/delegate-to-hub/SKILL.md | workspace | delegate to hub, delegation ticket, hub delegation, escalate to hub, file delegation | pm |
 | design-foundation | 1.1.0 | active | skills/design-foundation/SKILL.md | workspace | design foundation, design principles, design guide, design tokens setup, design decision record | architect |
 | documentation-writing | 1.0.3 | active | skills/documentation-writing/SKILL.md | workspace | write documentation, create guide, draft communication, write manual, create tutorial, documentation, technical writing | pm |
 | evidence-ledger | 1.1.0 | active | skills/evidence-ledger/SKILL.md | workspace | evidence ledger, citation ledger, claim verification, source verification, evidence tracking | pm |
@@ -227,8 +228,8 @@
 
 - **Commands with parity (gemini mirror)**: 7 / 7
 - **Commands with codex prompts mapping**: 7 / 7
-- **Skills in all four mirrors**: 3 / 56
-- **Skills in claude+gemini only (both)**: 0 / 56 (common-template skills are parity-exempt)
+- **Skills in all four mirrors**: 3 / 57
+- **Skills in claude+gemini only (both)**: 0 / 57 (common-template skills are parity-exempt)
 
 ---
 
