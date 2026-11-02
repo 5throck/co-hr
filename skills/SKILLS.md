@@ -70,6 +70,7 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `org-design-framework` | 1.0.0 | active | org-design-consultant | 2026-08-23 | — | — |
 | `consulting-report-writing` | 1.0.1 | active | pm | 2026-10-08 | — | — |
 | `labor-compliance-audit` | 1.0.0 | active | labor-compliance-analyst | 2026-08-25 | — | — |
+| `delegate-to-hub` | 1.0.1 | active | pm | 2026-11-02 | — | — |
 
 **Scope notes — registries intentionally absent from this seed:**
 
