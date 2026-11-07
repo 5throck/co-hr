@@ -14,13 +14,13 @@ examples:
 phases: [2]
 handoff_to: [org-design-consultant]
 handoff_from: [pm]
-required_skills: [performance-system-design]
-version: "1.1.1"
-last_updated: 2026-10-28
+required_skills: [performance-system-design, competency-modeling]
+version: "1.1.2"
+last_updated: 2026-11-08
 lifecycle:
   phase: production
   created: "2026-08-23"
-  last_updated: "2026-08-23"
+  last_updated: 2026-11-07
   governance: docs/lifecycle/agents/performance-management-consultant.md
 ---
 

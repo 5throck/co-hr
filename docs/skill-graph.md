@@ -11,12 +11,12 @@
 | Skill (scope/name) | Layer | Version | Required-by Agents | Phases | Relates-to | Inputs | Outputs |
 |--------------------|-------|---------|-------------------|--------|------------|--------|---------|
 | `root/accessibility-audit` | L3 | 1.1.0 | — | — | — | — | — |
-| `root/agent-lifecycle-manager` | L3 | 1.3.1 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
+| `root/agent-lifecycle-manager` | L3 | 1.4.0 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/career-path-succession-planning` | L3 | 1.0.0 | root/career-succession-consultant | — | root/compensation-benchmarking (composes_with), root/learning-curriculum-design (composes_with), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/stakeholder-alignment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/ci-triage` | L3 | 0.2.0 | — | — | — | — | — |
 | `root/compensation-benchmarking` | L3 | 1.0.0 | root/compensation-benefits-analyst | — | root/consulting-report-writing (composes_with), root/hr-metrics-analysis (follows), root/learning-curriculum-design (follows), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with) | — | — |
-| `root/competency-modeling` | L3 | 1.0.0 | — | — | — | — | — |
+| `root/competency-modeling` | L3 | 1.0.0 | root/career-succession-consultant, root/learning-development-specialist, root/performance-management-consultant | — | — | — | — |
 | `root/consulting-report-writing` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/decision-record` | L3 | 1.1.0 | — | — | — | — | — |
 | `root/delegate-to-hub` | L3 | 1.0.1 | — | — | — | — | — |
@@ -31,7 +31,7 @@
 | `root/hr-metrics-analysis` | L3 | 1.0.1 | root/data-analyst | — | root/consulting-report-writing (follows) | — | — |
 | `root/i18n-audit` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-formatting` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
-| `root/i18n-layout` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-layout` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-locale-config` | L3 | 1.0.0 | root/i18n-specialist | — | — | — | — |
 | `root/k-dart` | L3 | 2.1.2 | — | — | root/k-ecos (composes_with), root/k-kosis (composes_with), root/k-law | — | — |
 | `root/k-ecos` | L3 | 1.0.0 | — | — | root/k-dart (composes_with), root/k-kosis (composes_with), root/k-opendata (composes_with) | — | — |
@@ -50,13 +50,13 @@
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/script-lifecycle-manager` | L3 | 1.2.2 | — | — | — | — | — |
-| `root/security-scan` | L3 | 1.2.0 | — | — | — | — | — |
+| `root/security-scan` | L3 | 1.3.0 | — | — | — | — | — |
 | `root/service-design` | L3 | 1.1.0 | — | — | root/accessibility-audit (follows), root/token-usage-lint (follows), root/ui-ux-design-intelligence (follows) | — | — |
 | `root/skill-lifecycle-manager` | L3 | 1.5.0 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
 | `root/source-command-commit-push-pr` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/stakeholder-alignment` | L3 | 1.0.1 | root/change-management-partner | — | root/org-readiness-assessment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
-| `root/standup-synthesizer` | L3 | 1.0.0 | — | — | — | — | — |
-| `root/sync` | L3 | 1.8.0 | — | — | — | — | — |
+| `root/standup-synthesizer` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/sync` | L3 | 1.9.0 | — | — | — | — | — |
 | `root/talent-acquisition-strategy` | L3 | 1.0.0 | root/talent-acquisition-specialist | — | root/compensation-benchmarking (follows) | — | — |
 | `root/team-builder` | L3 | 1.2.0 | — | — | — | — | — |
 | `root/token-usage-lint` | L3 | 1.1.0 | — | — | root/ui-ux-design-intelligence (follows) | — | — |
@@ -274,7 +274,7 @@ None — every capability has a single content hash.
 
 ## Skills Without `used_by` (G6)
 
-40 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
+39 skill nodes have no `used_by` edge (no agent `required_skills` / manifest `used_by_agents` entry).
 
 ### Suggested `required_by` agents (E4, report-only)
 
@@ -286,7 +286,7 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-03), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-08), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (54): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/career-path-succession-planning, root/ci-triage, root/compensation-benchmarking, root/competency-modeling, root/consulting-report-writing, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/hr-metrics-analysis, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/labor-compliance-audit, root/learning-curriculum-design, root/meeting-facilitation, root/org-design-framework, root/org-readiness-assessment, root/performance-system-design, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager … and 14 more
