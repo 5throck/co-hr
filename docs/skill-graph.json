@@ -9,8 +9,8 @@
       "name": "career-succession-consultant",
       "scope": "root",
       "capability": "career-succession-consultant",
-      "content_hash": "101f19af103d7c8b",
-      "version": "1.1.1",
+      "content_hash": "0f7bfaf132f263f2",
+      "version": "1.1.2",
       "mirrors": [
         "agents/career-succession-consultant.md"
       ]
@@ -61,7 +61,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "17347bf82d7dbd07",
+      "content_hash": "ec4fe47c22a21dc5",
       "version": "1.1.0",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -100,8 +100,8 @@
       "name": "learning-development-specialist",
       "scope": "root",
       "capability": "learning-development-specialist",
-      "content_hash": "9d2c4b2f38140e13",
-      "version": "1.1.1",
+      "content_hash": "b0c008e9c80f6807",
+      "version": "1.1.2",
       "mirrors": [
         "agents/learning-development-specialist.md"
       ]
@@ -126,8 +126,8 @@
       "name": "performance-management-consultant",
       "scope": "root",
       "capability": "performance-management-consultant",
-      "content_hash": "fbeafde6d66bbf61",
-      "version": "1.1.1",
+      "content_hash": "27f98347ee988470",
+      "version": "1.1.2",
       "mirrors": [
         "agents/performance-management-consultant.md"
       ]
@@ -322,7 +322,7 @@
       "scope": "root",
       "capability": "agent-lifecycle-manager",
       "content_hash": "230ce8c036a46601",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "mirrors": [
         "skills/agent-lifecycle-manager/SKILL.md",
         ".claude/skills/agent-lifecycle-manager/SKILL.md",
@@ -681,8 +681,8 @@
       "name": "i18n-layout",
       "scope": "root",
       "capability": "i18n-layout",
-      "content_hash": "7a078ebadc5c908f",
-      "version": "1.0.0",
+      "content_hash": "3991611b47f6aac6",
+      "version": "1.0.1",
       "mirrors": [
         "skills/i18n-layout/SKILL.md",
         ".claude/skills/i18n-layout/SKILL.md",
@@ -1023,8 +1023,8 @@
       "name": "security-scan",
       "scope": "root",
       "capability": "security-scan",
-      "content_hash": "3e12b15970e57e69",
-      "version": "1.2.0",
+      "content_hash": "6a70cb5e596dec68",
+      "version": "1.3.0",
       "mirrors": [
         "skills/security-scan/SKILL.md",
         ".claude/skills/security-scan/SKILL.md",
@@ -1113,8 +1113,8 @@
       "name": "standup-synthesizer",
       "scope": "root",
       "capability": "standup-synthesizer",
-      "content_hash": "c74ddbdf4afc867f",
-      "version": "1.0.0",
+      "content_hash": "78faf9d2096937e5",
+      "version": "1.1.0",
       "mirrors": [
         "skills/standup-synthesizer/SKILL.md",
         ".claude/skills/standup-synthesizer/SKILL.md",
@@ -1131,8 +1131,8 @@
       "name": "sync",
       "scope": "root",
       "capability": "sync",
-      "content_hash": "661843888f616b5a",
-      "version": "1.8.0",
+      "content_hash": "a0e1df01c91ed3ae",
+      "version": "1.9.0",
       "mirrors": [
         "skills/sync/SKILL.md",
         ".claude/skills/sync/SKILL.md",
@@ -2700,6 +2700,39 @@
       "from": "skill:root/compensation-benchmarking",
       "to": "skill:root/talent-acquisition-strategy",
       "source": "prose"
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/competency-modeling",
+      "to": "agent:root/career-succession-consultant",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/career-succession-consultant.md",
+        "field": "required_skills",
+        "index": 1
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/competency-modeling",
+      "to": "agent:root/learning-development-specialist",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/learning-development-specialist.md",
+        "field": "required_skills",
+        "index": 1
+      }
+    },
+    {
+      "type": "used_by",
+      "from": "skill:root/competency-modeling",
+      "to": "agent:root/performance-management-consultant",
+      "source": "required_skills",
+      "provenance": {
+        "file": "agents/performance-management-consultant.md",
+        "field": "required_skills",
+        "index": 1
+      }
     },
     {
       "type": "references",
