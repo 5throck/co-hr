@@ -9,7 +9,7 @@
       "name": "career-succession-consultant",
       "scope": "root",
       "capability": "career-succession-consultant",
-      "content_hash": "0f7bfaf132f263f2",
+      "content_hash": "ab5c27d59513ba17",
       "version": "1.1.2",
       "mirrors": [
         "agents/career-succession-consultant.md"
@@ -22,7 +22,7 @@
       "name": "change-management-partner",
       "scope": "root",
       "capability": "change-management-partner",
-      "content_hash": "1ba9046ceb1e6915",
+      "content_hash": "32ddf0a816a5e8dd",
       "version": "1.1.1",
       "mirrors": [
         "agents/change-management-partner.md"
@@ -35,7 +35,7 @@
       "name": "compensation-benefits-analyst",
       "scope": "root",
       "capability": "compensation-benefits-analyst",
-      "content_hash": "0243b79e184a1b8e",
+      "content_hash": "2d4ff72130c79792",
       "version": "1.1.1",
       "mirrors": [
         "agents/compensation-benefits-analyst.md"
@@ -48,7 +48,7 @@
       "name": "data-analyst",
       "scope": "root",
       "capability": "data-analyst",
-      "content_hash": "cd4c219c686b4eb3",
+      "content_hash": "049f6b88c3a6b700",
       "version": "1.1.1",
       "mirrors": [
         "agents/data-analyst.md"
@@ -61,7 +61,7 @@
       "name": "i18n-specialist",
       "scope": "root",
       "capability": "i18n-specialist",
-      "content_hash": "ec4fe47c22a21dc5",
+      "content_hash": "d45d626c470fa397",
       "version": "1.1.0",
       "mirrors": [
         "agents/i18n-specialist.md"
@@ -74,7 +74,7 @@
       "name": "labor-compliance-analyst",
       "scope": "root",
       "capability": "labor-compliance-analyst",
-      "content_hash": "9c62d9b30caf7f51",
+      "content_hash": "f10c5578170bb377",
       "version": "1.1.1",
       "mirrors": [
         "agents/labor-compliance-analyst.md"
@@ -87,7 +87,7 @@
       "name": "labor-relations-specialist",
       "scope": "root",
       "capability": "labor-relations-specialist",
-      "content_hash": "466d9ed3911a8447",
+      "content_hash": "d241f8c0ba007df0",
       "version": "1.1.1",
       "mirrors": [
         "agents/labor-relations-specialist.md"
@@ -100,7 +100,7 @@
       "name": "learning-development-specialist",
       "scope": "root",
       "capability": "learning-development-specialist",
-      "content_hash": "b0c008e9c80f6807",
+      "content_hash": "08dcace3909cd7f2",
       "version": "1.1.2",
       "mirrors": [
         "agents/learning-development-specialist.md"
@@ -113,7 +113,7 @@
       "name": "org-design-consultant",
       "scope": "root",
       "capability": "org-design-consultant",
-      "content_hash": "fef7c7c002df36de",
+      "content_hash": "1850e865eb3952b4",
       "version": "1.1.1",
       "mirrors": [
         "agents/org-design-consultant.md"
@@ -126,7 +126,7 @@
       "name": "performance-management-consultant",
       "scope": "root",
       "capability": "performance-management-consultant",
-      "content_hash": "27f98347ee988470",
+      "content_hash": "7e488cdf24c2a9e3",
       "version": "1.1.2",
       "mirrors": [
         "agents/performance-management-consultant.md"
@@ -152,7 +152,7 @@
       "name": "safety-health-officer",
       "scope": "root",
       "capability": "safety-health-officer",
-      "content_hash": "d739a9d74c79b63b",
+      "content_hash": "9e905e2de5aa5358",
       "version": "1.1.1",
       "mirrors": [
         "agents/safety-health-officer.md"
@@ -165,7 +165,7 @@
       "name": "talent-acquisition-specialist",
       "scope": "root",
       "capability": "talent-acquisition-specialist",
-      "content_hash": "fa199b2a2b1e3d00",
+      "content_hash": "0e0d23228ce96ff4",
       "version": "1.1.1",
       "mirrors": [
         "agents/talent-acquisition-specialist.md"
@@ -2032,6 +2032,30 @@
   "edges": [
     {
       "type": "references",
+      "from": "agent:root/career-succession-consultant",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/change-management-partner",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/compensation-benefits-analyst",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/data-analyst",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
       "from": "agent:root/i18n-specialist",
       "to": "skill:root/i18n-audit",
       "source": "prose"
@@ -2075,7 +2099,43 @@
     {
       "type": "references",
       "from": "agent:root/i18n-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/i18n-specialist",
       "to": "skill:root/translate",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/labor-compliance-analyst",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/labor-relations-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/learning-development-specialist",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/org-design-consultant",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/performance-management-consultant",
+      "to": "skill:root/meeting-facilitation",
       "source": "prose"
     },
     {
@@ -2094,6 +2154,18 @@
       "type": "references",
       "from": "agent:root/pm",
       "to": "skill:root/skill-lifecycle-manager",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/safety-health-officer",
+      "to": "skill:root/meeting-facilitation",
+      "source": "prose"
+    },
+    {
+      "type": "references",
+      "from": "agent:root/talent-acquisition-specialist",
+      "to": "skill:root/meeting-facilitation",
       "source": "prose"
     },
     {
