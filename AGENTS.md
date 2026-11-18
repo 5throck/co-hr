@@ -32,15 +32,19 @@ This document is the **Single Source of Truth (SSOT)** for the agent ecosystem, 
 | **I18N Specialist Agent** | [`agents/i18n-specialist.md`](agents/i18n-specialist.md) | Medium | Locale documentation — translation zones, language-policy enforcement, Korean plain-language output. |
 
 <!-- VARIANT-AGENTS-START -->
+| **automation-engineer** | [`agents/automation-engineer.md`](agents/automation-engineer.md) | Medium | Executes the /sync pipeline row, implements repository automation (project scripts, hooks, CI workflow files), and implements approved plans for the project software and tooling layer with their unit tests |
 | **career-succession-consultant** | [`agents/career-succession-consultant.md`](agents/career-succession-consultant.md) | Medium | Career and succession consultant - designs career pathing, leadership pipelines, and succession plans (HRD). Use when: c |
 | **change-management-partner** | [`agents/change-management-partner.md`](agents/change-management-partner.md) | Medium | Change management partner - manages change for org restructuring or new HR system rollouts, stakeholder alignment, resis |
 | **compensation-benefits-analyst** | [`agents/compensation-benefits-analyst.md`](agents/compensation-benefits-analyst.md) | Medium | Compensation and benefits analyst - designs wage structures, incentive schemes, benefits programs, and conducts compensa |
+| **contract-gate-engineer** | [`agents/contract-gate-engineer.md`](agents/contract-gate-engineer.md) | Medium | Owns runtime schema (Zod) contract patterns for interface boundaries, IPC channels, and API endpoints, and the contract-safety rules around them. Owns the zod-contract-gate skill |
 | **data-analyst** | [`agents/data-analyst.md`](agents/data-analyst.md) | Medium | HR data analyst - analyzes workforce statistics, turnover, hiring conversion, and labor-cost data, and builds HR dashboa |
+| **design-system-lead** | [`agents/design-system-lead.md`](agents/design-system-lead.md) | Medium | Guides a project from domain evidence to design principles, recorded design decisions, and a 3-layer token architecture, staying style-neutral. Owns the design-foundation skill |
 | **labor-compliance-analyst** | [`agents/labor-compliance-analyst.md`](agents/labor-compliance-analyst.md) | Medium | Labor compliance analyst - reviews compliance with the labor legislation of the target jurisdiction (see the active coun |
 | **labor-relations-specialist** | [`agents/labor-relations-specialist.md`](agents/labor-relations-specialist.md) | Medium | Labor relations specialist - supports responses to labor-relations-authority proceedings (unfair dismissal / unfair labo |
 | **learning-development-specialist** | [`agents/learning-development-specialist.md`](agents/learning-development-specialist.md) | Medium | Learning and development specialist - designs training systems, competency models, and training program operations (HRD) |
 | **org-design-consultant** | [`agents/org-design-consultant.md`](agents/org-design-consultant.md) | Medium | Org design consultant - designs organizational structure, job architecture, workforce planning, governance, and restruct |
 | **performance-management-consultant** | [`agents/performance-management-consultant.md`](agents/performance-management-consultant.md) | Medium | Performance management consultant - designs performance evaluation systems, KPI/OKR frameworks, and feedback processes ( |
+| **public-data-analyst** | [`agents/public-data-analyst.md`](agents/public-data-analyst.md) | Medium | Operates and maintains the Korean public-data gateway skills (BOK ECOS, KOSIS, KRX, DART, Open Law, data.go.kr): key setup, endpoint behaviour, response normalisation, and citation of source and receipt IDs. Does not make domain judgements; routes those to the project domain lead |
 | **safety-health-officer** | [`agents/safety-health-officer.md`](agents/safety-health-officer.md) | Medium | Safety and health officer - reviews compliance with the jurisdiction’s occupational safety and health legislation (inclu |
 | **talent-acquisition-specialist** | [`agents/talent-acquisition-specialist.md`](agents/talent-acquisition-specialist.md) | Medium | Talent acquisition specialist - designs recruiting strategy, sourcing channels, selection processes, and talent pipeline |
 <!-- VARIANT-AGENTS-END -->
@@ -51,6 +55,15 @@ This document is the **Single Source of Truth (SSOT)** for the agent ecosystem, 
 See [`agents/pm.md`](agents/pm.md) for the PM Agent full definition.
 
 <!-- VARIANT-AGENT-DETAILS-START -->
+### automation-engineer
+
+| Field | Value |
+|-------|-------|
+| **File** | [`agents/automation-engineer.md`](agents/automation-engineer.md) |
+| **Tier** | medium |
+| **Phases** | — |
+| **Role** | Executes the /sync pipeline row, implements repository automation (project scripts, hooks, CI workflow files), and implements approved plans for the project software and tooling layer with their unit tests |
+
 ### career-succession-consultant
 
 | Field | Value |
