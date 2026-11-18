@@ -1,6 +1,6 @@
 # VERSION_MANIFEST.md
 
-**Generated**: 2026-11-18T05:16:37.530Z
+**Generated**: 2026-11-18T05:19:10.743Z
 **Manifest Version**: 1.0
 **Location**: docs/VERSION_MANIFEST.md
 
@@ -19,13 +19,13 @@
 
 | Name | File | Tier | Model | Last Modified |
 |------|------|------|-------|---------------|
-| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | N/A |
+| automation-engineer | agents/automation-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | career-succession-consultant | agents/career-succession-consultant.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | change-management-partner | agents/change-management-partner.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | compensation-benefits-analyst | agents/compensation-benefits-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | N/A |
+| contract-gate-engineer | agents/contract-gate-engineer.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | data-analyst | agents/data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
-| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | N/A |
+| design-system-lead | agents/design-system-lead.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | i18n-specialist | agents/i18n-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | labor-compliance-analyst | agents/labor-compliance-analyst.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | labor-relations-specialist | agents/labor-relations-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
@@ -33,7 +33,7 @@
 | org-design-consultant | agents/org-design-consultant.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | performance-management-consultant | agents/performance-management-consultant.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | pm | agents/pm.md | medium | inherit | 2026-10-28 |
-| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | N/A |
+| public-data-analyst | agents/public-data-analyst.md | medium | claude-sonnet-5-5 | 2026-11-18 |
 | README_ko | agents/README_ko.md | N/A | — | 2026-10-10 |
 | safety-health-officer | agents/safety-health-officer.md | medium | claude-sonnet-5-5 | 2026-11-10 |
 | talent-acquisition-specialist | agents/talent-acquisition-specialist.md | medium | claude-sonnet-5-5 | 2026-11-10 |
