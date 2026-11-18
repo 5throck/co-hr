@@ -4,8 +4,9 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-18](2026-11-18.md) | chore: deliver common agents (automation-engineer, contract-gate-engineer, design-system-lead, public-data-analyst) + lifecycle records (T-20261112-008) |
 | [2026-11-17](2026-11-17.md) | chore(sync): land 2026-11-10 graft-to-trail migration residue — platform configs per provenance audit |
-| [2026-11-10](2026-11-10.md) | docs(guides): sweep dangling /meeting mentions — mirror workspace-root PR #1947 |
+| 2026-11-10 | docs(guides): sweep dangling /meeting mentions — mirror workspace-root PR #1947 |
 | 2026-11-08 | docs(skills): workspace sync (79 files) |
 | 2026-11-03 | docs(skills): workspace sync (22 files) |
 | 2026-11-02 | chore(templates): upgrade template delivery 0.26.0 -> 0.27.0 |
