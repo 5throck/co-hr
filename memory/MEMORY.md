@@ -4,6 +4,7 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-19](2026-11-19.md) | chore(upgrade): template 0.30.0 wave delivery (STEP I, dry-run clean) |
 | [2026-11-18](2026-11-18.md) | chore: deliver common agents (automation-engineer, contract-gate-engineer, design-system-lead, public-data-analyst) + lifecycle records (T-20261112-008) |
 | [2026-11-17](2026-11-17.md) | chore(sync): land 2026-11-10 graft-to-trail migration residue — platform configs per provenance audit |
 | 2026-11-10 | docs(guides): sweep dangling /meeting mentions — mirror workspace-root PR #1947 |
