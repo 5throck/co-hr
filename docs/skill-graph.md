@@ -26,10 +26,10 @@
 | `root/explain-me` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/finishing-a-development-branch` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
-| `root/handbook` | L3 | 0.6.0 | — | — | — | — | — |
+| `root/handbook` | L3 | 0.6.2 | — | — | — | — | — |
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
 | `root/hr-metrics-analysis` | L3 | 1.0.1 | root/data-analyst | — | root/consulting-report-writing (follows) | — | — |
-| `root/i18n-audit` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
+| `root/i18n-audit` | L3 | 1.0.2 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-formatting` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-layout` | L3 | 1.1.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-locale-config` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
@@ -41,7 +41,7 @@
 | `root/k-opendata` | L3 | 1.2.3 | root/public-data-analyst | — | root/k-ecos (composes_with), root/k-kosis | — | — |
 | `root/labor-compliance-audit` | L3 | 1.0.0 | root/labor-compliance-analyst, root/labor-relations-specialist, root/safety-health-officer | — | root/org-readiness-assessment (follows), root/stakeholder-alignment (composes_with) | — | — |
 | `root/learning-curriculum-design` | L3 | 1.0.0 | root/learning-development-specialist | — | root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
-| `root/meeting-facilitation` | L3 | 1.5.0 | — | — | — | — | — |
+| `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
 | `root/org-design-framework` | L3 | 1.0.0 | root/org-design-consultant | — | root/hr-metrics-analysis (follows), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (follows) | — | — |
 | `root/org-readiness-assessment` | L3 | 1.0.1 | root/change-management-partner | — | root/labor-compliance-audit (follows), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/performance-system-design` | L3 | 1.0.0 | root/performance-management-consultant | — | root/career-path-succession-planning (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
@@ -99,6 +99,7 @@ Catalog table above — not skill references and not yet resolved as graph edges
 
 | Document | Type | Cites skills | References | Supersedes |
 |----------|------|--------------|------------|------------|
+| `dec:DEC-20261028-05` | decision | — | — | — |
 | `doc:AGENTS.md` | doc | `root/agent-lifecycle-manager`, `root/meeting-facilitation`, `root/platform-command-lifecycle-manager`, `root/platform-skill-lifecycle-manager`, `root/project-review`, `root/security-scan`, `root/skill-lifecycle-manager`, `root/sync` | — | — |
 | `doc:CLAUDE.md` | doc | `root/meeting-facilitation` | — | — |
 | `doc:CODEX.md` | doc | `root/meeting-facilitation` | — | — |
@@ -270,6 +271,7 @@ None — every capability has a single content hash.
 
 | Type | Count | Nodes |
 |------|-------|-------|
+| decision | 1 | (expected until docs `references` edges are mined) |
 | skill | 5 | root/api-documentation, root/explain-me, root/finishing-a-development-branch, root/source-command-commit-push-pr, root/standup-synthesizer |
 
 ## Skills Without `used_by` (G6)
@@ -286,7 +288,7 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-19), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-24), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (54): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/career-path-succession-planning, root/ci-triage, root/compensation-benchmarking, root/competency-modeling, root/consulting-report-writing, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/hr-metrics-analysis, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/labor-compliance-audit, root/learning-curriculum-design, root/meeting-facilitation, root/org-design-framework, root/org-readiness-assessment, root/performance-system-design, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager … and 14 more
