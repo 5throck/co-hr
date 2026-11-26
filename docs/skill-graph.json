@@ -179,7 +179,7 @@
       "scope": "root",
       "capability": "pm",
       "content_hash": "dde26ae12e8b4f44",
-      "version": "0.1.0",
+      "version": "0.2.1",
       "mirrors": [
         "agents/pm.md"
       ]

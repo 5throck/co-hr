@@ -4,10 +4,11 @@
 
 | Date | Summary |
 |------|---------|
+| [2026-11-26](2026-11-26.md) | chore(scripts): workspace sync (16 files) |
 | [2026-11-24](2026-11-24.md) | chore(upgrade): template 0.30.0 wave delivery (delivery lane completed per T-20261124-004 family) |
 | [2026-11-19](2026-11-19.md) | chore(upgrade): template 0.30.0 wave delivery (STEP I, dry-run clean) |
-| [2026-11-18](2026-11-18.md) | chore: deliver common agents (automation-engineer, contract-gate-engineer, design-system-lead, public-data-analyst) + lifecycle records (T-20261112-008) |
-| [2026-11-17](2026-11-17.md) | chore(sync): land 2026-11-10 graft-to-trail migration residue — platform configs per provenance audit |
+| 2026-11-18 | chore: deliver common agents (automation-engineer, contract-gate-engineer, design-system-lead, public-data-analyst) + lifecycle records (T-20261112-008) |
+| 2026-11-17 | chore(sync): land 2026-11-10 graft-to-trail migration residue — platform configs per provenance audit |
 | 2026-11-10 | docs(guides): sweep dangling /meeting mentions — mirror workspace-root PR #1947 |
 | 2026-11-08 | docs(skills): workspace sync (79 files) |
 | 2026-11-03 | docs(skills): workspace sync (22 files) |
