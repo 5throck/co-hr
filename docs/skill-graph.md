@@ -10,21 +10,21 @@
 
 | Skill (scope/name) | Layer | Version | Required-by Agents | Phases | Relates-to | Inputs | Outputs |
 |--------------------|-------|---------|-------------------|--------|------------|--------|---------|
-| `root/accessibility-audit` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/accessibility-audit` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/agent-lifecycle-manager` | L3 | 1.4.0 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
 | `root/career-path-succession-planning` | L3 | 1.0.0 | root/career-succession-consultant | — | root/compensation-benchmarking (composes_with), root/learning-curriculum-design (composes_with), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/stakeholder-alignment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
-| `root/ci-triage` | L3 | 0.2.0 | root/automation-engineer | — | — | — | — |
+| `root/ci-triage` | L3 | 0.2.1 | root/automation-engineer | — | — | — | — |
 | `root/compensation-benchmarking` | L3 | 1.0.0 | root/compensation-benefits-analyst | — | root/consulting-report-writing (composes_with), root/hr-metrics-analysis (follows), root/learning-curriculum-design (follows), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with) | — | — |
 | `root/competency-modeling` | L3 | 1.0.0 | root/career-succession-consultant, root/learning-development-specialist, root/performance-management-consultant | — | — | — | — |
 | `root/consulting-report-writing` | L3 | 1.0.1 | — | — | — | — | — |
-| `root/decision-record` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/decision-record` | L3 | 1.1.1 | — | — | root/documentation-writing (composes_with), root/evidence-ledger (composes_with) | — | — |
 | `root/delegate-to-hub` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/design-foundation` | L3 | 1.1.1 | root/design-system-lead | — | root/accessibility-audit (composes_with), root/token-usage-lint (composes_with), root/ui-ux-design-intelligence (enables) | — | — |
 | `root/documentation-writing` | L3 | 1.0.3 | — | — | root/team-builder (composes_with) | — | — |
-| `root/evidence-ledger` | L3 | 1.1.0 | — | — | — | — | — |
+| `root/evidence-ledger` | L3 | 1.1.1 | — | — | root/documentation-writing (follows), root/research-analysis (follows) | — | — |
 | `root/explain-me` | L3 | 1.0.1 | — | — | — | — | — |
-| `root/finishing-a-development-branch` | L3 | 1.0.2 | — | — | — | — | — |
+| `root/finishing-a-development-branch` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
 | `root/handbook` | L3 | 0.6.2 | — | — | — | — | — |
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
@@ -49,10 +49,10 @@
 | `root/platform-skill-lifecycle-manager` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
-| `root/script-lifecycle-manager` | L3 | 1.2.2 | root/automation-engineer | — | — | — | — |
+| `root/script-lifecycle-manager` | L3 | 1.2.3 | root/automation-engineer | — | — | — | — |
 | `root/security-scan` | L3 | 1.3.0 | — | — | — | — | — |
 | `root/service-design` | L3 | 1.1.0 | — | — | root/accessibility-audit (follows), root/token-usage-lint (follows), root/ui-ux-design-intelligence (follows) | — | — |
-| `root/skill-lifecycle-manager` | L3 | 1.5.0 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
+| `root/skill-lifecycle-manager` | L3 | 1.5.1 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
 | `root/source-command-commit-push-pr` | L3 | 1.0.3 | — | — | — | — | — |
 | `root/stakeholder-alignment` | L3 | 1.0.1 | root/change-management-partner | — | root/org-readiness-assessment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/standup-synthesizer` | L3 | 1.1.0 | — | — | — | — | — |
@@ -288,7 +288,7 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-26), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-11-27), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (54): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/career-path-succession-planning, root/ci-triage, root/compensation-benchmarking, root/competency-modeling, root/consulting-report-writing, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/hr-metrics-analysis, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/labor-compliance-audit, root/learning-curriculum-design, root/meeting-facilitation, root/org-design-framework, root/org-readiness-assessment, root/performance-system-design, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager … and 14 more
