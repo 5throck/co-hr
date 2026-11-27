@@ -215,6 +215,6 @@ Key rules:
 
 ## Template Provenance
 
-- **Template-Version**: 0.30.0
+- **Template-Version**: 0.31.0
 - **Template-Variant**: co-hr
 - **Target-Jurisdiction**: KR
