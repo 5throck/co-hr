@@ -13,11 +13,11 @@
 | `root/accessibility-audit` | L3 | 1.1.2 | — | — | — | — | — |
 | `root/agent-lifecycle-manager` | L3 | 1.4.0 | — | — | root/skill-lifecycle-manager (composes_with) | — | — |
 | `root/api-documentation` | L3 | 1.0.2 | — | — | — | — | — |
-| `root/career-path-succession-planning` | L3 | 1.0.0 | root/career-succession-consultant | — | root/compensation-benchmarking (composes_with), root/learning-curriculum-design (composes_with), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/stakeholder-alignment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
+| `root/career-path-succession-planning` | L3 | 1.0.0 | root/career-succession-consultant | root/phase 2 | root/compensation-benchmarking (composes_with), root/learning-curriculum-design (composes_with), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/stakeholder-alignment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/ci-triage` | L3 | 0.2.1 | root/automation-engineer | — | — | — | — |
-| `root/compensation-benchmarking` | L3 | 1.0.0 | root/compensation-benefits-analyst | — | root/consulting-report-writing (composes_with), root/hr-metrics-analysis (follows), root/learning-curriculum-design (follows), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with) | — | — |
-| `root/competency-modeling` | L3 | 1.0.0 | root/career-succession-consultant, root/learning-development-specialist, root/performance-management-consultant | — | — | — | — |
-| `root/consulting-report-writing` | L3 | 1.0.1 | — | — | — | — | — |
+| `root/compensation-benchmarking` | L3 | 1.0.0 | root/compensation-benefits-analyst | root/phase 2 | root/consulting-report-writing (composes_with), root/hr-metrics-analysis (follows), root/learning-curriculum-design (follows), root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with) | — | — |
+| `root/competency-modeling` | L3 | 1.0.0 | root/career-succession-consultant, root/learning-development-specialist, root/performance-management-consultant | root/phase 2 | — | — | — |
+| `root/consulting-report-writing` | L3 | 1.0.1 | — | root/phase 3 | — | — | — |
 | `root/decision-record` | L3 | 1.2.0 | — | — | root/documentation-writing (composes_with), root/evidence-ledger (composes_with) | — | — |
 | `root/delegate-to-hub` | L3 | 1.0.1 | — | — | — | — | — |
 | `root/design-foundation` | L3 | 1.1.1 | root/design-system-lead | — | root/accessibility-audit (composes_with), root/token-usage-lint (composes_with), root/ui-ux-design-intelligence (enables) | — | — |
@@ -28,7 +28,7 @@
 | `root/gateguard` | L3 | 1.0.2 | root/automation-engineer | — | — | — | — |
 | `root/handbook` | L3 | 0.6.2 | — | — | — | — | — |
 | `root/handbook-sync-audit` | L3 | 1.0.5 | — | — | — | — | — |
-| `root/hr-metrics-analysis` | L3 | 1.0.1 | root/data-analyst | — | root/consulting-report-writing (follows) | — | — |
+| `root/hr-metrics-analysis` | L3 | 1.0.1 | root/data-analyst | root/phase 1, root/phase 3 | root/consulting-report-writing (follows) | — | — |
 | `root/i18n-audit` | L3 | 1.0.2 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-formatting` | L3 | 1.0.1 | root/i18n-specialist | — | — | — | — |
 | `root/i18n-layout` | L3 | 1.1.1 | root/i18n-specialist | — | — | — | — |
@@ -39,12 +39,12 @@
 | `root/k-krx` | L3 | 1.0.3 | root/public-data-analyst | — | root/k-dart (composes_with), root/k-ecos (composes_with), root/k-kosis (composes_with), root/k-opendata (composes_with) | — | — |
 | `root/k-law` | L3 | 1.0.3 | root/public-data-analyst | — | root/k-dart, root/k-kosis | — | — |
 | `root/k-opendata` | L3 | 1.2.3 | root/public-data-analyst | — | root/k-ecos (composes_with), root/k-kosis | — | — |
-| `root/labor-compliance-audit` | L3 | 1.0.0 | root/labor-compliance-analyst, root/labor-relations-specialist, root/safety-health-officer | — | root/org-readiness-assessment (follows), root/stakeholder-alignment (composes_with) | — | — |
-| `root/learning-curriculum-design` | L3 | 1.0.0 | root/learning-development-specialist | — | root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
+| `root/labor-compliance-audit` | L3 | 1.0.0 | root/labor-compliance-analyst, root/labor-relations-specialist, root/safety-health-officer | root/phase 1, root/phase 2 | root/org-readiness-assessment (follows), root/stakeholder-alignment (composes_with) | — | — |
+| `root/learning-curriculum-design` | L3 | 1.0.0 | root/learning-development-specialist | root/phase 2 | root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
-| `root/org-design-framework` | L3 | 1.0.0 | root/org-design-consultant | — | root/hr-metrics-analysis (follows), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (follows) | — | — |
-| `root/org-readiness-assessment` | L3 | 1.0.1 | root/change-management-partner | — | root/labor-compliance-audit (follows), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
-| `root/performance-system-design` | L3 | 1.0.0 | root/performance-management-consultant | — | root/career-path-succession-planning (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
+| `root/org-design-framework` | L3 | 1.0.0 | root/org-design-consultant | root/phase 2, root/phase 3 | root/hr-metrics-analysis (follows), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (follows) | — | — |
+| `root/org-readiness-assessment` | L3 | 1.0.1 | root/change-management-partner | root/phase 1, root/phase 2 | root/labor-compliance-audit (follows), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
+| `root/performance-system-design` | L3 | 1.0.0 | root/performance-management-consultant | root/phase 2 | root/career-path-succession-planning (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/project-review` | L3 | 1.3.2 | — | — | — | — | — |
@@ -54,10 +54,10 @@
 | `root/service-design` | L3 | 1.1.0 | — | — | root/accessibility-audit (follows), root/token-usage-lint (follows), root/ui-ux-design-intelligence (follows) | — | — |
 | `root/skill-lifecycle-manager` | L3 | 1.5.2 | — | — | root/script-lifecycle-manager (composes_with) | — | — |
 | `root/source-command-commit-push-pr` | L3 | 1.0.3 | — | — | — | — | — |
-| `root/stakeholder-alignment` | L3 | 1.0.1 | root/change-management-partner | — | root/org-readiness-assessment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
+| `root/stakeholder-alignment` | L3 | 1.0.1 | root/change-management-partner | root/phase 1, root/phase 2 | root/org-readiness-assessment (follows), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/standup-synthesizer` | L3 | 1.1.0 | — | — | — | — | — |
 | `root/sync` | L3 | 1.11.0 | root/automation-engineer | — | — | — | — |
-| `root/talent-acquisition-strategy` | L3 | 1.0.0 | root/talent-acquisition-specialist | — | root/compensation-benchmarking (follows) | — | — |
+| `root/talent-acquisition-strategy` | L3 | 1.0.0 | root/talent-acquisition-specialist | root/phase 2 | root/compensation-benchmarking (follows) | — | — |
 | `root/team-builder` | L3 | 1.2.0 | — | — | — | — | — |
 | `root/token-usage-lint` | L3 | 1.1.0 | — | — | root/ui-ux-design-intelligence (follows) | — | — |
 | `root/translate` | L3 | 1.0.3 | — | — | root/documentation-writing (composes_with) | — | — |
@@ -69,6 +69,9 @@
 
 Skills used in specific lifecycle phases (from `variant.json` `skill_manifest`); phase numbering is per scope:
 
+- **root/phase 1** (Research & Analysis): root/hr-metrics-analysis, root/labor-compliance-audit, root/org-readiness-assessment, root/stakeholder-alignment
+- **root/phase 2** (Design Review & Approval): root/career-path-succession-planning, root/compensation-benchmarking, root/competency-modeling, root/labor-compliance-audit, root/learning-curriculum-design, root/org-design-framework, root/org-readiness-assessment, root/performance-system-design, root/stakeholder-alignment, root/talent-acquisition-strategy
+- **root/phase 3** (Implementation & Delivery): root/consulting-report-writing, root/hr-metrics-analysis, root/org-design-framework
 
 ## Edge Types
 

@@ -334,6 +334,30 @@
       "layer": "L3"
     },
     {
+      "id": "phase:root/1",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 1,
+      "label": "Research & Analysis"
+    },
+    {
+      "id": "phase:root/2",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 2,
+      "label": "Design Review & Approval"
+    },
+    {
+      "id": "phase:root/3",
+      "type": "phase",
+      "layer": "L3",
+      "scope": "root",
+      "ordinal": 3,
+      "label": "Implementation & Delivery"
+    },
+    {
       "id": "procedure.co-hr.compensation-benchmarking",
       "type": "procedure",
       "layer": "L3"
@@ -2709,6 +2733,12 @@
       "source": "procedure_schema"
     },
     {
+      "type": "phase",
+      "from": "skill:root/career-path-succession-planning",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
       "type": "composes_with",
       "from": "skill:root/career-path-succession-planning",
       "to": "skill:root/compensation-benchmarking",
@@ -2844,6 +2874,12 @@
       "source": "procedure_schema"
     },
     {
+      "type": "phase",
+      "from": "skill:root/compensation-benchmarking",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
       "type": "composes_with",
       "from": "skill:root/compensation-benchmarking",
       "to": "skill:root/consulting-report-writing",
@@ -2977,6 +3013,12 @@
       }
     },
     {
+      "type": "phase",
+      "from": "skill:root/competency-modeling",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
       "type": "references",
       "from": "skill:root/competency-modeling",
       "to": "skill:root/career-path-succession-planning",
@@ -3005,6 +3047,12 @@
       "from": "skill:root/competency-modeling",
       "to": "skill:root/performance-system-design",
       "source": "prose"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/consulting-report-writing",
+      "to": "phase:root/3",
+      "source": "skill_manifest"
     },
     {
       "type": "composes_with",
@@ -3203,6 +3251,18 @@
       "from": "skill:root/hr-metrics-analysis",
       "to": "output_type.implementation_metrics",
       "source": "procedure_schema"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/hr-metrics-analysis",
+      "to": "phase:root/1",
+      "source": "skill_manifest"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/hr-metrics-analysis",
+      "to": "phase:root/3",
+      "source": "skill_manifest"
     },
     {
       "type": "follows",
@@ -5214,6 +5274,18 @@
       "source": "procedure_schema"
     },
     {
+      "type": "phase",
+      "from": "skill:root/labor-compliance-audit",
+      "to": "phase:root/1",
+      "source": "skill_manifest"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/labor-compliance-audit",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
       "type": "references",
       "from": "skill:root/labor-compliance-audit",
       "to": "skill:root/consulting-report-writing",
@@ -5282,6 +5354,12 @@
       "from": "skill:root/learning-curriculum-design",
       "to": "output_type.learning_roadmap",
       "source": "procedure_schema"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/learning-curriculum-design",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
     },
     {
       "type": "references",
@@ -5384,6 +5462,18 @@
       }
     },
     {
+      "type": "phase",
+      "from": "skill:root/org-design-framework",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/org-design-framework",
+      "to": "phase:root/3",
+      "source": "skill_manifest"
+    },
+    {
       "type": "follows",
       "from": "skill:root/org-design-framework",
       "to": "skill:root/hr-metrics-analysis",
@@ -5465,6 +5555,18 @@
       "source": "procedure_schema"
     },
     {
+      "type": "phase",
+      "from": "skill:root/org-readiness-assessment",
+      "to": "phase:root/1",
+      "source": "skill_manifest"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/org-readiness-assessment",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
       "type": "follows",
       "from": "skill:root/org-readiness-assessment",
       "to": "skill:root/labor-compliance-audit",
@@ -5527,6 +5629,12 @@
       "from": "skill:root/performance-system-design",
       "to": "output_type.performance_system_design",
       "source": "procedure_schema"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/performance-system-design",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
     },
     {
       "type": "follows",
@@ -5672,6 +5780,18 @@
       "source": "procedure_schema"
     },
     {
+      "type": "phase",
+      "from": "skill:root/stakeholder-alignment",
+      "to": "phase:root/1",
+      "source": "skill_manifest"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/stakeholder-alignment",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
+    },
+    {
       "type": "follows",
       "from": "skill:root/stakeholder-alignment",
       "to": "skill:root/org-readiness-assessment",
@@ -5721,6 +5841,12 @@
       "from": "skill:root/talent-acquisition-strategy",
       "to": "output_type.talent_plan",
       "source": "procedure_schema"
+    },
+    {
+      "type": "phase",
+      "from": "skill:root/talent-acquisition-strategy",
+      "to": "phase:root/2",
+      "source": "skill_manifest"
     },
     {
       "type": "follows",
