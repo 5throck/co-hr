@@ -510,7 +510,7 @@
       "name": "consulting-report-writing",
       "scope": "root",
       "capability": "hr-consulting-report-writing",
-      "content_hash": "b4d2d3ff459cd7bb",
+      "content_hash": "957e5edd02e1b57f",
       "version": "1.0.1",
       "mirrors": [
         "skills/consulting-report-writing/SKILL.md",
