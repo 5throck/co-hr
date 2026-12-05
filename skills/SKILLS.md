@@ -20,14 +20,14 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `agent-lifecycle-manager` | 1.4.0 | active | pm | 2026-11-06 | — | PM-led hiring/firing workflows + skill attach/detach rules |
 | `finishing-a-development-branch` | 1.1.1 | active | pm | 2026-11-27 | — | Workspace override — redirects branch completion to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `meeting-facilitation` | 1.6.0 | active | pm | 2026-11-21 | — | Canonical meeting skill; `meeting` is a trigger alias, not a separate skill directory |
-| `project-review` | 1.3.2 | active | pm | 2026-10-08 | — | — |
+| `project-review` | 1.3.3 | active | pm | 2026-10-08 | — | — |
 | `platform-command-lifecycle-manager` | 1.1.1 | active | pm | 2026-11-27 | — | Mirrored 2026-09-04 from .claude/skills |
 | `platform-skill-lifecycle-manager` | 1.1.1 | active | pm | 2026-11-27 | — | Mirrored 2026-09-04 from .claude/skills |
 | `script-lifecycle-manager` | 1.2.3 | active | pm | 2026-11-26 | — | — |
 | `security-scan` | 1.3.0 | active | pm | 2026-11-04 | — | Reassigned from security-expert — not defined in templates/common/agents/ or any variant, caused orphan on every propagated variant |
 | `source-command-commit-push-pr` | 1.0.3 | active | pm | — | — | Redirects commit+push+PR requests to /sync (mirrored 2026-09-04 from .claude/skills) |
 | `skill-lifecycle-manager` | 1.5.2 | active | pm | 2026-11-27 | — | Skill Request Workflow (agent-initiated, PM-approved) + Deprecation & Removal |
-| `sync` | 1.11.0 | active | automation-engineer | 2026-11-28 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
+| `sync` | 1.11.1 | active | automation-engineer | 2026-12-03 | — | Full project sync pipeline — lifecycle, audit, publish, commit, push, PR. Reassigned from lifecycle-manager — same orphan cause as security-scan |
 | `team-builder` | 1.2.0 | active | pm | 2026-10-26 | — | — |
 | `translate` | 1.0.3 | active | pm | 2026-08-24 | — | — |
 | `explain-me` | 1.0.1 | experimental | pm | 2026-08-03 | — | Single-file interactive HTML report generation. Inspired by beret21/reportme (MIT). Korean loanword data in references/loanword-refinements.json |
@@ -70,7 +70,7 @@ Registry of the skills this template delivers: one row per `templates/common/ski
 | `org-design-framework` | 1.0.0 | active | org-design-consultant | 2026-08-23 | — | — |
 | `consulting-report-writing` | 1.0.1 | active | pm | 2026-10-08 | — | — |
 | `labor-compliance-audit` | 1.0.0 | active | labor-compliance-analyst | 2026-08-25 | — | — |
-| `delegate-to-hub` | 1.0.1 | active | pm | 2026-11-02 | — | — |
+| `delegate-to-hub` | 1.1.0 | active | pm | 2026-11-02 | — | — |
 
 **Scope notes — registries intentionally absent from this seed:**
 
