@@ -47,7 +47,7 @@
 | `root/performance-system-design` | L3 | 1.0.0 | root/performance-management-consultant | root/phase 2 | root/career-path-succession-planning (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
-| `root/project-review` | L3 | 1.3.3 | — | — | — | — | — |
+| `root/project-review` | L3 | 1.3.4 | — | — | — | — | — |
 | `root/research-analysis` | L3 | 1.0.2 | — | — | root/documentation-writing (enables) | — | — |
 | `root/script-lifecycle-manager` | L3 | 1.2.3 | root/automation-engineer | — | — | — | — |
 | `root/security-scan` | L3 | 1.3.0 | — | — | — | — | — |

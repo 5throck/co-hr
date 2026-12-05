@@ -4,24 +4,21 @@ Auto-composed from `.claude/last-upgrade-delivery.json` at delivery time — thi
 
 - Variant: co-hr
 - Template: 0.32.2 → 0.32.2
-- Delivered: 56 file(s) at 2026-12-04T14:20:39.732Z
+- Delivered: 33 file(s) at 2026-12-05T09:11:17.776Z
 
 ### Delivery footprint
 
-- scripts/ — 27 file(s)
-- .claude/ — 4 file(s)
-- docs/ — 4 file(s)
-- skills/ — 4 file(s)
-- .agents/ — 3 file(s)
-- .codex/ — 3 file(s)
-- .gemini/ — 3 file(s)
-- (root) — 3 file(s)
-- .hermes/ — 3 file(s)
-- .github/ — 1 file(s)
-- agents/ — 1 file(s)
+- scripts/ — 25 file(s)
+- skills/ — 2 file(s)
+- .agents/ — 1 file(s)
+- .claude/ — 1 file(s)
+- .codex/ — 1 file(s)
+- .gemini/ — 1 file(s)
+- .hermes/ — 1 file(s)
+- (root) — 1 file(s)
 
 ### Decisions
 
-- INFO: 166 / WARN: 60 / ERROR: 0
+- INFO: 154 / WARN: 60 / ERROR: 0
 
 _Full inventory: `.claude/last-upgrade-delivery.json` (dev-sync Step 3.9 auto-E5 diff attribution; ERROR dispositions block auto-E5 until resolved)._
