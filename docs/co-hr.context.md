@@ -233,7 +233,7 @@ Key rules:
 
 ---
 
-*co-hr.context.md version: 1.1 — restructured to the WS-09 standard slot order (Tech Stack / Agents / Skills / Environment Setup / Development Workflow / Guidelines / File Organization Policy / Domain Rules); v1.0 content preserved*
+*co-hr.context.md version: 1.2*
 
 ## Template Provenance
 
