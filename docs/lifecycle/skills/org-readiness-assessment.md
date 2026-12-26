@@ -6,18 +6,18 @@
 
 - **Skill**: org-readiness-assessment
 - **Status**: active
-- **Owner**: change-management-partner
-- **Created**: 2026-10-08
+- **Owner**: pm
+- **Created**: 2026-12-26
 
 ## Description
 
-Guides the Change Management Partner through diagnosing an organization's capacity to absorb and sustain change. Produces readiness scores, capability gap analysis, and change management cost estimates that support engagement budgeting.
+Diagnoses an organization's capacity to absorb and sustain change, including a consulting transformation, an HR redesign, a Brown Field integration or a Green Field ramp-up. Produces readiness scores, a capability gap analysis, and change-management or integration cost estimates that feed engagement budgeting or the financial model. Use when: "organizational readiness", "change readiness", "change capacity", "readiness assessment", "transformation readiness".
 
 ## Phase History
 
 | Date | From | To | Reason | Approver |
 |------|------|----|--------|----------|
-| 2026-10-08 | - | production | Initial record derived from SKILL.md frontmatter | change-management-partner |
+| 2026-12-26 | - | production | Initial record derived from SKILL.md frontmatter | pm |
 
 ## Acceptance Criteria
 
@@ -25,4 +25,4 @@ Guides the Change Management Partner through diagnosing an organization's capaci
 
 - [x] Skill SKILL.md exists at `skills/org-readiness-assessment/SKILL.md`
 - [x] Frontmatter valid: name, description, status, scope, version, owner populated
-- [x] Owner assigned: change-management-partner
+- [x] Owner assigned: pm
