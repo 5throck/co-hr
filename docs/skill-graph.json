@@ -402,7 +402,7 @@
       "name": "agent-lifecycle-manager",
       "scope": "root",
       "capability": "agent-lifecycle-manager",
-      "content_hash": "02b12b1af951e5b8",
+      "content_hash": "230ce8c036a46601",
       "version": "1.4.0",
       "mirrors": [
         "skills/agent-lifecycle-manager/SKILL.md",
@@ -5564,18 +5564,6 @@
       "from": "skill:root/org-readiness-assessment",
       "to": "output_type.relations_landscape",
       "source": "procedure_schema"
-    },
-    {
-      "type": "phase",
-      "from": "skill:root/org-readiness-assessment",
-      "to": "phase:root/1",
-      "source": "skill_manifest"
-    },
-    {
-      "type": "phase",
-      "from": "skill:root/org-readiness-assessment",
-      "to": "phase:root/2",
-      "source": "skill_manifest"
     },
     {
       "type": "references",
