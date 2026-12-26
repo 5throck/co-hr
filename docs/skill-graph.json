@@ -402,7 +402,7 @@
       "name": "agent-lifecycle-manager",
       "scope": "root",
       "capability": "agent-lifecycle-manager",
-      "content_hash": "230ce8c036a46601",
+      "content_hash": "02b12b1af951e5b8",
       "version": "1.4.0",
       "mirrors": [
         "skills/agent-lifecycle-manager/SKILL.md",
@@ -977,9 +977,9 @@
       "layer": "L3",
       "name": "org-readiness-assessment",
       "scope": "root",
-      "capability": "hr-org-readiness-assessment",
-      "content_hash": "707116dea3d1858a",
-      "version": "1.0.1",
+      "capability": "org-readiness-assessment",
+      "content_hash": "70427d91e2220798",
+      "version": "2.0.0",
       "mirrors": [
         "skills/org-readiness-assessment/SKILL.md",
         ".claude/skills/org-readiness-assessment/SKILL.md",
@@ -987,6 +987,11 @@
         ".agents/skills/org-readiness-assessment/SKILL.md",
         ".codex/skills/org-readiness-assessment/SKILL.md",
         ".hermes/skills/org-readiness-assessment/SKILL.md"
+      ],
+      "outputs": [
+        "readiness-scores",
+        "capability-gap-analysis",
+        "change-mgmt-cost-estimates"
       ]
     },
     {
@@ -5573,51 +5578,42 @@
       "source": "skill_manifest"
     },
     {
-      "type": "follows",
+      "type": "references",
       "from": "skill:root/org-readiness-assessment",
       "to": "skill:root/labor-compliance-audit",
-      "source": "relates_to",
-      "provenance": {
-        "file": "skills/org-readiness-assessment/SKILL.md",
-        "field": "relates_to",
-        "index": 0
-      }
+      "source": "prose"
     },
     {
       "type": "composes_with",
       "from": "skill:root/org-readiness-assessment",
       "to": "skill:root/performance-system-design",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/org-readiness-assessment/SKILL.md",
-        "field": "relates_to",
-        "index": 3
-      }
+      "source": "override",
+      "reason": "Relation of this variant for the common org-readiness-assessment skill; a common skill cannot name it in relates_to (design 2026-12-26-org-readiness-common-skill)."
     },
     {
-      "type": "composes_with",
+      "type": "references",
+      "from": "skill:root/org-readiness-assessment",
+      "to": "skill:root/performance-system-design",
+      "source": "prose"
+    },
+    {
+      "type": "references",
       "from": "skill:root/org-readiness-assessment",
       "to": "skill:root/stakeholder-alignment",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/org-readiness-assessment/SKILL.md",
-        "field": "relates_to",
-        "index": 1
-      }
+      "source": "prose"
     },
     {
       "type": "composes_with",
       "from": "skill:root/org-readiness-assessment",
       "to": "skill:root/talent-acquisition-strategy",
-      "source": "relates_to",
-      "symmetric": true,
-      "provenance": {
-        "file": "skills/org-readiness-assessment/SKILL.md",
-        "field": "relates_to",
-        "index": 2
-      }
+      "source": "override",
+      "reason": "Relation of this variant for the common org-readiness-assessment skill; a common skill cannot name it in relates_to (design 2026-12-26-org-readiness-common-skill)."
+    },
+    {
+      "type": "references",
+      "from": "skill:root/org-readiness-assessment",
+      "to": "skill:root/talent-acquisition-strategy",
+      "source": "prose"
     },
     {
       "type": "used_by",
