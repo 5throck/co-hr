@@ -43,7 +43,7 @@
 | `root/learning-curriculum-design` | L3 | 1.0.0 | root/learning-development-specialist | root/phase 2 | root/org-design-framework (composes_with), root/org-readiness-assessment (composes_with), root/performance-system-design (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/meeting-facilitation` | L3 | 1.6.0 | — | — | — | — | — |
 | `root/org-design-framework` | L3 | 1.0.0 | root/org-design-consultant | root/phase 2, root/phase 3 | root/hr-metrics-analysis (follows), root/org-readiness-assessment (composes_with), root/performance-system-design (composes_with), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (follows) | — | — |
-| `root/org-readiness-assessment` | L3 | 2.0.0 | root/change-management-partner | root/phase 1, root/phase 2 | root/performance-system-design (composes_with), root/talent-acquisition-strategy (composes_with) | — | readiness-scores, capability-gap-analysis, change-mgmt-cost-estimates |
+| `root/org-readiness-assessment` | L3 | 2.0.0 | root/change-management-partner | — | root/performance-system-design (composes_with), root/talent-acquisition-strategy (composes_with) | — | readiness-scores, capability-gap-analysis, change-mgmt-cost-estimates |
 | `root/performance-system-design` | L3 | 1.0.0 | root/performance-management-consultant | root/phase 2 | root/career-path-succession-planning (follows), root/stakeholder-alignment (composes_with), root/talent-acquisition-strategy (composes_with) | — | — |
 | `root/platform-command-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
 | `root/platform-skill-lifecycle-manager` | L3 | 1.1.1 | — | — | — | — | — |
@@ -69,8 +69,8 @@
 
 Skills used in specific lifecycle phases (from `variant.json` `skill_manifest`); phase numbering is per scope:
 
-- **root/phase 1** (Research & Analysis): root/hr-metrics-analysis, root/labor-compliance-audit, root/org-readiness-assessment, root/stakeholder-alignment
-- **root/phase 2** (Design Review & Approval): root/career-path-succession-planning, root/compensation-benchmarking, root/competency-modeling, root/labor-compliance-audit, root/learning-curriculum-design, root/org-design-framework, root/org-readiness-assessment, root/performance-system-design, root/stakeholder-alignment, root/talent-acquisition-strategy
+- **root/phase 1** (Research & Analysis): root/hr-metrics-analysis, root/labor-compliance-audit, root/stakeholder-alignment
+- **root/phase 2** (Design Review & Approval): root/career-path-succession-planning, root/compensation-benchmarking, root/competency-modeling, root/labor-compliance-audit, root/learning-curriculum-design, root/org-design-framework, root/performance-system-design, root/stakeholder-alignment, root/talent-acquisition-strategy
 - **root/phase 3** (Implementation & Delivery): root/consulting-report-writing, root/hr-metrics-analysis, root/org-design-framework
 
 ## Edge Types
@@ -291,7 +291,7 @@ Inferred from procedure steps that cite the skill and are owned via `step_by_age
 
 ## Skill Usage (E3)
 
-Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-26), window 90 days. Skill nodes with usage: 0.
+Joined from memory `## Skills Used` sections (names resolve via capability); reference date = newest memory log (2026-12-27), window 90 days. Skill nodes with usage: 0.
 
 - **used-but-unlinked** (usage > 0, no `used_by`) (0): —
 - **unused** (0 sessions in 90 days) (54): root/accessibility-audit, root/agent-lifecycle-manager, root/api-documentation, root/career-path-succession-planning, root/ci-triage, root/compensation-benchmarking, root/competency-modeling, root/consulting-report-writing, root/decision-record, root/delegate-to-hub, root/design-foundation, root/documentation-writing, root/evidence-ledger, root/explain-me, root/finishing-a-development-branch, root/gateguard, root/handbook, root/handbook-sync-audit, root/hr-metrics-analysis, root/i18n-audit, root/i18n-formatting, root/i18n-layout, root/i18n-locale-config, root/k-dart, root/k-ecos, root/k-kosis, root/k-krx, root/k-law, root/k-opendata, root/labor-compliance-audit, root/learning-curriculum-design, root/meeting-facilitation, root/org-design-framework, root/org-readiness-assessment, root/performance-system-design, root/platform-command-lifecycle-manager, root/platform-skill-lifecycle-manager, root/project-review, root/research-analysis, root/script-lifecycle-manager … and 14 more

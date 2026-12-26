@@ -1,5 +1,5 @@
 variant=co-hr
-version=0.36.0
+version=0.37.0
 platform=all
 country=KR
-upgraded=2026-12-26T20:39:13.995Z
+upgraded=2026-12-26T22:25:35.060Z
